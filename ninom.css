@@ -1,0 +1,49 @@
+.con{
+    height: 508px;
+    width: 100%;
+    justify-content: center;
+}
+
+.bn:hover{
+    background-color: rgb(234, 239, 239);
+    color: black;
+}
+
+.nav-link:hover {
+    color: yellow !important;        
+    background-color: #333;        
+}
+
+.fa-magnifying-glass:hover {
+    color: yellow;
+}
+
+.con-5{
+    margin-bottom: 100px;
+}
+
+.wsc{
+    margin-top: 70px;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+}
+
+.lorem{
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    color: #1d1b28;
+}
+
+.req{
+    padding-top: 80px;
+    padding-left: 120px;
+}
+.main1{
+    display: flex;
+}
+
+
+
+
+
+
